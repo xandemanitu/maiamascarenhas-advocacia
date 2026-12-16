@@ -1,6 +1,6 @@
 services:
 - type: web
-  name: maiamascarenhas-advocacia
+  name: advogadox
   runtime: static
   buildCommand: mkdir -p public && cp *.html *.css *.webp *.woff2 *.txt public/
   staticPublishPath: ./public

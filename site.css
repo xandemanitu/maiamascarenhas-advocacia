@@ -11,3 +11,35 @@ ol{padding:0 0 0 20px;margin:30px 0 0 6px;border-left:1px solid #92bcaa}li{list-
 @media(max-width:800px){.bar{height:70px}nav{display:none}nav.open{display:grid;position:absolute;top:100%;left:0;background:var(--ink);width:100%;padding:20px 6%;gap:0}nav a{padding:13px;border-top:1px solid var(--line)}#toggle{display:block;font-size:24px;width:44px;height:44px}.bar .outline{margin-left:auto}.split,.two{grid-template-columns:100%;gap:18px}section{padding:52px 0}.two{margin-top:24px}.intro{width:58%}h1{font-size:66px}.intro p{font-size:16px}.wire{display:none}figure{width:58%}}
 @media(max-width:680px){.bar .outline{display:none}.logo svg{width:38px}.intro{width:100%;padding:40px 0 0}.intro p{max-width:100%;margin-bottom:21px}.intro h1{font-size:clamp(55px,15vw,82px);margin:22px 0 18px}.intro .label{letter-spacing:.1em}.btn{font-size:15px;padding:14px 20px}.jump{margin:14px 0 0}.stage figure{position:relative;right:auto;width:100vw;margin:6px 0 0 -5vw;height:min(104vw,510px);mask-image:linear-gradient(transparent,#000 15%)}figure img{object-position:50% 0}figure:after{background:linear-gradient(0deg,#042620,transparent 42%)}figcaption{right:6%;bottom:6%}.cards{grid-template-columns:1fr}article{padding:24px}article svg{margin-bottom:15px}h2{font-size:45px;margin-bottom:20px}.float{right:12px;bottom:14px;width:48px;height:48px}summary{font-size:17px}#scale{text-align:center}#scale h2{margin:0 auto 26px}#scale button{margin:auto}.profile{flex-wrap:wrap}footer .wrap{padding-bottom:24px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Advocacia X */
+body{--ink:#04251e;--accent:#755020;background-color:#f8f0df;color:#10332a}
+header,.hero,.dark,footer{--mint:#f3cf8d;--accent:var(--mint);--line:#d6b57766}
+body,.hero,.dark,article,header,.btn{
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' width='160' height='160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence baseFrequency='.44 .7' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath filter='url(%23f)' opacity='.32' d='M0 0H160V160H0z'/%3E%3C/svg%3E");
+ background-blend-mode:overlay;
+}
+header{border-color:#bc9658}
+.logo{font:normal 37px/1 Instrument,Georgia,serif;letter-spacing:.02em;gap:7px}
+.logo b{font:italic 1.62em/.85 Instrument,serif;transform:scaleX(1.22);background:linear-gradient(115deg,#b98542 10%,#f8cf85 40%,#fff7d5 50%,#daa455 60%,#ffeeae);background-size:250%;background-clip:text;color:transparent;animation:shine 6s ease infinite}
+@keyframes shine{0%,55%{background-position:100%}90%,100%{background-position:0%}}
+.outline,.btn{border-radius:6px}
+.outline{border-color:#d9b574}
+.btn,.float{color:#072e25!important;background:linear-gradient(108deg,#d6a554,#f9dea2 47%,#d5aa64);box-shadow:0 4px 14px #15130126}
+.btn:hover,.float:hover,.outline:hover{background:#ffe4a8}
+.btn{font:600 17px DM;padding:18px 29px}
+.intro h1{margin:36px 0 48px;line-height:.99;font-size:clamp(68px,7.4vw,108px)}
+.intro .label i{display:none}
+.jump{color:#f8e5c4}
+figure{mask-image:linear-gradient(90deg,transparent,#000 37%)}
+figure:after{background:linear-gradient(0deg,#041b16df,transparent 27%),linear-gradient(90deg,#04251e,transparent 49%)}
+figcaption{color:#fff6db;text-shadow:0 2px 6px #000}
+article{background-color:#fff9ed;border-radius:5px;border-color:#bc965870}
+article:hover{border-color:#aa7a34}
+.cards{margin-top:35px}
+.papelaria{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#ddbd80}
+.papelaria div{aspect-ratio:1.45;background:url(identidade.webp) left 96%/204% auto no-repeat}
+.papelaria div+div{background-position:right 96%}
+#contato .btn{background:#09372e;color:#ffe1aa!important}
+@media(max-width:880px){.logo{font-size:29px}.intro h1{font-size:7.6vw}}
+@media(max-width:680px){.intro h1{font-size:min(15vw,83px);margin:23px 0 30px}.intro .label{font-size:10px}.btn{padding:15px 21px;font-size:15px}.papelaria div{aspect-ratio:1.22}.intro{padding-top:35px}}
