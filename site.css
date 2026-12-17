@@ -44,14 +44,14 @@ article:hover{border-color:#aa7a34}
 @media(max-width:880px){.logo{font-size:29px}.intro h1{font-size:7.6vw}}
 @media(max-width:680px){.intro h1{font-size:min(15vw,83px);margin:23px 0 30px}.intro .label{font-size:10px}.btn{padding:15px 21px;font-size:15px}.papelaria div{aspect-ratio:1.22}.intro{padding-top:35px}}
 
-/* Monograma caligráfico do cabeçalho */
+/* Apenas o X do cabeçalho */
 header .logo b {
-  --monograma: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 104 68'%3E%3Cpath d='M1 62C14 66 22 61 34 51L80 10Q89 1 103 4L103 5.5Q92 4 83 12L36 53C24 64 14 69 1 63.5Z M27 8C38 4 49 4 53 14L68 53Q71 63 85 61L85 62.5Q64 67 59 56L44 17C41 9 37 7 27 9.5Z'/%3E%3C/svg%3E");
   display: block;
-  width: 1.12em;
-  height: .74em;
+  width: .98em;
+  aspect-ratio: 508 / 408;
+  height: .787em;
   transform: none;
-  background-clip: border-box;
-  -webkit-mask: var(--monograma) center / contain no-repeat;
-  mask: var(--monograma) center / contain no-repeat;
+  background: url("./x-dourado.svg") center / contain no-repeat;
+  animation: none;
+  filter: drop-shadow(1px 2px 2px #00150e80);
 }
