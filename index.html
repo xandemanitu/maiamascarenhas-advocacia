@@ -1,4 +1,46 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Advocacia X | Alexandre Maia Mascarenhas • Direito Digital</title><meta name="description" content="Atendimento jurídico virtual em todo o Brasil. Contas bloqueadas, fraudes digitais, privacidade e questões cíveis, trabalhistas e de família."><meta name="theme-color" content="#062e28"><link rel="stylesheet" href="site.css"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=AW-11287141528"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-11287141528');document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me/"]');if(a&&window.gtag){gtag('event','conversion',{'send_to':'AW-11287141528/PCQUCIWl984dEJi5kIYq','value':1.0,'currency':'BRL'});}});</script></head><body id="inicio"><a class="skip" href="#principal">Pular para o conteúdo</a>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Advocacia X | Alexandre Maia Mascarenhas • Direito Digital</title><meta name="description" content="Atendimento jurídico virtual em todo o Brasil. Contas bloqueadas, fraudes digitais, privacidade e questões cíveis, trabalhistas e de família."><meta name="theme-color" content="#062e28"><link rel="stylesheet" href="site.css"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=AW-11287141528"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-11287141528');document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me/"]');if(a&&window.gtag){gtag('event','conversion',{'send_to':'AW-11287141528/PCQUCIWl984dEJi5kIYq','value':1.0,'currency':'BRL'});}});</script><style>
+.instagram-invite {
+  position: fixed;
+  z-index: 30;
+  inset-inline-start: 1rem;
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  box-sizing: border-box;
+  width: min(21rem, calc(100vw - 2rem));
+  padding: 1rem 1.25rem;
+  border: 1px solid #ba955b;
+  border-radius: .85rem;
+  color: #f8eddc;
+  background: #062e28;
+  box-shadow: 0 8px 28px #001b1750;
+}
+.instagram-invite h2 { margin: 0 2rem .85rem 0; font-size: 1rem; line-height: 1.35; }
+.instagram-invite a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border-radius: .45rem;
+  padding: .35rem .75rem;
+  color: #062e28;
+  background: #f0ce90;
+  font-weight: 700;
+}
+.instagram-invite button {
+  position: absolute;
+  top: .35rem;
+  right: .4rem;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: 1.5rem/1 sans-serif;
+  cursor: pointer;
+}
+@media (max-width: 680px) {
+  .instagram-invite { bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+}
+</style>
+</head><body id="inicio"><a class="skip" href="#principal">Pular para o conteúdo</a>
 <header><div class="wrap bar"><a class="logo" href="#inicio">advocacia <b>X</b></a>
 <nav id="menu"><a href="#digital">Atuação</a><a href="#liminar">Liminar</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></nav>
 <a class="outline" href="#contato">Contato</a><button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu">☰</button></div></header>
@@ -62,4 +104,28 @@ function play(){cancelAnimationFrame(frame);let start=performance.now();function
 const btn=document.querySelector('#again');btn.onclick=play;function mode(){btn.hidden=red.matches;if(red.matches)play()}mode();red.onchange=mode;
 draw(red.matches?6:0);new IntersectionObserver(([e],o)=>{if(e.isIntersecting){o.disconnect();play()}}).observe(document.querySelector('#scale svg'))
 
-</script></body></html>
+</script><aside class="instagram-invite" id="instagram-invite" aria-labelledby="instagram-invite-title" hidden>
+  <button type="button" aria-label="Fechar convite do Instagram">×</button>
+  <h2 id="instagram-invite-title">Já segue @advocaciamundial?</h2>
+  <a href="https://www.instagram.com/advocaciamundial/" target="_blank" rel="noopener noreferrer">Seguir no Instagram <span aria-hidden="true">↗</span></a>
+</aside>
+<script>
+(() => {
+  const invite = document.getElementById('instagram-invite');
+  const storageKey = 'advocaciax-instagram-invite';
+  try {
+    if (sessionStorage.getItem(storageKey)) return;
+  } catch {}
+  const dismiss = () => { invite.hidden = true; };
+  invite.querySelector('button').addEventListener('click', dismiss);
+  invite.querySelector('a').addEventListener('click', dismiss);
+  invite.addEventListener('keydown', event => {
+    if (event.key === 'Escape') dismiss();
+  });
+  setTimeout(() => {
+    invite.hidden = false;
+    try { sessionStorage.setItem(storageKey, 'shown'); } catch {}
+  }, 1200);
+})();
+</script>
+</body></html>
